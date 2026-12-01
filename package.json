@@ -16,6 +16,7 @@
   },
   "files": [
     "index.js",
+    "README.md",
     "cordis.patch.yml",
     "locale/en.json",
     "locale/zh.json",
