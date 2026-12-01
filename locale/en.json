@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Local model request queue",
+    "description": "Sends model requests to a local inference server one at a time, so several agents stop sharing one engine queue and evicting its prompt cache.",
+    "detail": "docs/DETAIL.md"
+  }
+}

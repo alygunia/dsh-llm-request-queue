@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "本地模型请求串行队列",
+    "description": "把发往本地推理服务的模型请求排队成每次一个，避免多个 agent 共用同一引擎队列、互相挤掉 prompt cache。",
+    "detail": "docs/DETAIL.md"
+  }
+}

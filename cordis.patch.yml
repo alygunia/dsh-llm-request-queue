@@ -1,0 +1,9 @@
+# Host bundle for this profile: insert one plugin row backed by this package.
+- insert:
+    - id: llm-request-queue
+      name: '@local/dsh-llm-request-queue'
+      config:
+        providers: ['local']
+        maxConcurrent: 1
+        stallReleaseMs: 900000
+        logWaitMs: 2000
